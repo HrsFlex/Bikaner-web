@@ -1,0 +1,38 @@
+{
+  "name": "bikaner-sweets-jabalpur",
+  "version": "1.0.0",
+  "description": "Sweet shop website for Bikaner Sweets in Jabalpur, Madhya Pradesh",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "dev:3001": "vite --port 3001",
+    "dev:8080": "vite --port 8080", 
+    "dev:host": "vite --host 0.0.0.0 --port 3001",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "lucide-react": "^0.263.1",
+    "framer-motion": "^10.12.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.37",
+    "@types/react-dom": "^18.0.11",
+    "@vitejs/plugin-react": "^4.0.0",
+    "eslint": "^8.38.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.3.4",
+    "vite": "^4.3.9"
+  },
+  "keywords": ["sweet shop", "bikaner", "jabalpur", "madhya pradesh", "e-commerce"],
+  "author": "Bikaner Sweets Jabalpur",
+  "license": "MIT"
+}
